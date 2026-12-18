@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | ลัทธพล ยันประเวศ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Ot</a>
+      <nav>
+        <a href="index.html" class="active">ประวัติส่วนตัว</a>
+        <a href="#contact">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="hero card">
+      <img class="avatar" id="avatar" src="profile.jpg" alt="รูปโปรไฟล์ ลัทธพล ยันประเวศ (โอ็ต)" title="คลิกเพื่อเปลี่ยนสีกรอบ">
+      <div class="hero-text">
+        <p class="greeting" id="greeting">สวัสดี</p>
+        <h1>นาย ลัทธพล ยันประเวศ</h1>
+        <p class="nickname">ชื่อเล่น: โอ็ต </p>
+        <p class="role">นักศึกษาสาขาวิทยาการคอมพิวเตอร์</p>
+        <a href="#contact" class="btn">ติดต่อฉัน</a>
+      </div>
+    </section>
+
+    
+    <section class="card">
+      <h2>เกี่ยวกับฉัน</h2>
+      <p>
+        สนใจด้านการสร้างสรรค์งานดิจิทัล ชอบวาดภาพ ทำโมเดล 3 มิติด้วย Blender
+        ทำแอนิเมชัน และดัดแปลงเกม (Game Modding) ปัจจุบันกำลังศึกษาด้านการพัฒนาเกมและเว็บไซต์
+      </p>
+    </section>
+
+    <!-- Info -->
+    <section class="card">
+      <h2>ข้อมูลส่วนตัว</h2>
+      <table class="info">
+        <tr><th>ชื่อ-นามสกุล</th><td>นาย ลัทธพล ยันประเวศ</td></tr>
+        <tr><th>ชื่อเล่น</th><td>โอ็ต</td></tr>
+        <tr><th>การศึกษา</th><td>วิทยาการคอมพิวเตอร์</td></tr>
+        <tr><th>อีเมล</th><td>oathomey1@example.com</td></tr>
+        <tr><th>โทรศัพท์</th><td>063-241-9200</td></tr>
+      </table>
+    </section>
+
+
+    <section class="card">
+      <h2>งานอดิเรก</h2>
+      <ul class="tags">
+        <li>🎨 วาดภาพ</li>
+        <li>🧊 Blender 3D</li>
+        <li>🎮 ดัดแปลงเกม</li>
+        <li>🎬 ทำแอนิเมชัน</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="card" id="contact">
+      <h2>ฟอร์มติดต่อ</h2>
+      <p class="muted">กรอกข้อมูลให้ครบทุกช่อง แล้วกดส่งข้อความ</p>
+
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">ชื่อ-นามสกุล</label>
+          <input type="text" id="name" name="name" placeholder="เช่น สมชาย ใจดี">
+          <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">อีเมล</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com">
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="field">
+          <label for="phone">เบอร์โทรศัพท์</label>
+          <input type="tel" id="phone" name="phone" placeholder="0812345678">
+          <small class="error" id="phoneError"></small>
+        </div>
+
+        <div class="field">
+          <label for="subject">หัวข้อ</label>
+          <input type="text" id="subject" name="subject" placeholder="หัวข้อที่ต้องการติดต่อ">
+          <small class="error" id="subjectError"></small>
+        </div>
+
+        <div class="field">
+          <label for="message">ข้อความ</label>
+          <textarea id="message" name="message" rows="5" placeholder="พิมพ์ข้อความของคุณ..."></textarea>
+          <small class="error" id="messageError"></small>
+        </div>
+
+        <button type="submit" class="btn">ส่งข้อความ</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> ลัทธพล ยันประเวศ</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
